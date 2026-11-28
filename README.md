@@ -1,16 +1,17 @@
-## Hi there 👋
+# DLacupuncture
 
-<!--
-**dlacupuncture/dlacupuncture** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Website for Dragon Legend Oriental Medicine LLC (Fort Myers, FL).
 
-Here are some ideas to get you started:
+Plain static site: `index.html` + `styles.css` + images in `assets/img/`. No build step, no JavaScript.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Deploy (GitHub Pages)
+
+1. Push this folder to a repo named `DLacupuncture`.
+2. Repo → Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/ (root)`.
+3. Site will be at `https://<your-username>.github.io/DLacupuncture/`.
+
+## Editing
+
+- Practitioner bio: `#about` section of `index.html`.
+- Map: inline SVG in the `#visit` section of `index.html`, traced from Google Maps around the clinic; road labels are plain `<text>` elements.
+- Images: originals in `assets/photo/`, compressed WebP versions used by the page in `assets/img/`.
